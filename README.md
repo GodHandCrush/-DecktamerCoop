@@ -2,15 +2,15 @@
 
 给《驯牌师 / Decktamer》加上真正的双人、三人联机冒险：
 
-> 当前版本 **0.1.41（NativePreview 预览版）**，仅 Windows。
+> 当前版本 **0.1.42（NativePreview 预览版）**，仅 Windows。
 
-**[⬇ 下载 0.1.41](https://github.com/GodHandCrush/-DecktamerCoop/releases/latest)** ｜ 随便放哪个文件夹都行，解压后运行 `Install.cmd`，他会自动找游戏路径安装，装完从 Steam 正常启动游戏或者直接运行文件夹里的quickplay都可以
+**[⬇ 下载 0.1.42](https://github.com/GodHandCrush/-DecktamerCoop/releases/latest)** ｜ 随便放哪个文件夹都行，解压后运行 `Install.cmd`，他会自动找游戏路径安装，装完从 Steam 正常启动游戏或者直接运行文件夹里的quickplay都可以
 
 ## 功能
 
 **联机**
 - 2～3 人同房间，共用一块友方战场，全员结束回合后由房主统一结算
-- 局域网直连（房主给 IPv4 + 四位房间码），steam和樱花正在适配
+- 局域网直连（房主给 IPv4 + 四位房间码），也支持樱花 / frp-bus 这类 UDP 内网穿透：地址栏填「域名:公网端口」
 - 连接后房主直接开冒险即可，队友跟随房主进入同一局冒险，各用各的怪物、背包、初始牌组；续档时房主选原存档，队友用自己上次的配对存档
 - 背包右键可「赠与队友」，战斗外右键自己的怪物可「赠送怪物」
 
