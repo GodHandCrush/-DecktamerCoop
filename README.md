@@ -2,9 +2,9 @@
 
 给《驯牌师 / Decktamer》加上真正的双人、三人联机冒险：
 
-> 当前版本 **0.1.48（NativePreview 预览版）**，仅 Windows。
+> 当前版本 **0.1.49（NativePreview 预览版）**，仅 Windows。
 
-**[⬇ 下载 0.1.48](https://github.com/GodHandCrush/-DecktamerCoop/releases/latest)** ｜ 随便放哪个文件夹都行，解压后运行 `Install.cmd`，他会自动找游戏路径安装，装完从 Steam 正常启动游戏或者直接运行文件夹里的quickplay都可以
+**[⬇ 下载 0.1.49](https://github.com/GodHandCrush/-DecktamerCoop/releases/latest)** ｜ 随便放哪个文件夹都行，解压后运行 `Install.cmd`，他会自动找游戏路径安装，装完从 Steam 正常启动游戏或者直接运行文件夹里的quickplay都可以
 
 ## 功能
 
