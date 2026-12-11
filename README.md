@@ -2,9 +2,9 @@
 
 给《驯牌师 / Decktamer》加上真正的双人、三人联机冒险：
 
-> 当前版本 **0.1.52（NativePreview 预览版）**，仅 Windows。
+> 当前版本 **0.1.53（NativePreview 预览版）**，仅 Windows。
 
-**[⬇ 下载 0.1.52](https://github.com/GodHandCrush/-DecktamerCoop/releases/latest)** ｜ 随便放哪个文件夹都行，解压后运行 `Install.cmd`，他会自动找游戏路径安装，装完从 Steam 正常启动游戏或者直接运行文件夹里的quickplay都可以
+**[⬇ 下载 0.1.53](https://github.com/GodHandCrush/-DecktamerCoop/releases/latest)** ｜ 随便放哪个文件夹都行，解压后运行 `Install.cmd`，他会自动找游戏路径安装，装完从 Steam 正常启动游戏或者直接运行文件夹里的quickplay都可以
 
 ## 功能
 
@@ -28,7 +28,7 @@
 | 胜利空注射器（每人） | 1 | — |
 | 开局食物 | 1 组 | — |
 | 胜利回血 | 1 | — |
-| 总战斗数 | 8 | 8 / 10 / 12 |
+| 普通冒险总战斗数 | 8 | 8 / 10 / 12 |
 | 野生生物突变概率加成 | 50% | — |
 
 自制了独立于原版游戏的后期四线和五线战场用于匹配多人情形，可酌情开启或关闭
